@@ -2,4 +2,8 @@
 
 Vamos a la página de Amazon  
 
+Lo primero que hay que hacer es registrarse (inscribirse)  
+
+![](http://grabilla.com/05515-85c0a1aa-8e63-48de-b476-401314586edc.png)
+
 
