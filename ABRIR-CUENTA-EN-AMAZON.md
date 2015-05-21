@@ -26,6 +26,6 @@ Recibiremos una llamada (en inglés) al instante, que nos pedirá que introduzca
 
 Una vez verificada la identidad hemos de seleccionar un plan de soporte  
 
-
+![](http://grabilla.com/05515-7b447fc2-4008-4122-8402-554e1e08a223.png)
 
 
