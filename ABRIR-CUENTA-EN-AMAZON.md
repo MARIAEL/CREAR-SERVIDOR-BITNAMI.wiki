@@ -34,6 +34,6 @@ Nos aparecerá esta pantalla de bienvenida, hemos de seleccionar
 
 ![](http://grabilla.com/05515-bb06062d-fdfb-402d-8e38-126f18b40a41.png)
 
-En la pantalla siguiente
+En la pantalla siguiente finaliza la tarea en Amazon, ahora hemos de trabajar desde Bitnami.
 
 ![](http://grabilla.com/05515-9e1580f1-dd08-4dda-8462-e5b0a2f4ce35.png)
