@@ -8,7 +8,7 @@ Lo primero que hay que hacer es registrarse (inscribirse)
 
 Hacemos clic en **identificarse**  
 
-![](http://grabilla.com/05515-db384ccb-7c79-4644-b82b-d31251060e71.png)
+![](http://grabilla.com/05515-72e4260a-0079-4ded-ba18-4632e6764322.png)
 
 
 
