@@ -10,6 +10,10 @@ Hacemos clic en **identificarse**
 
 ![](http://grabilla.com/05515-72e4260a-0079-4ded-ba18-4632e6764322.png)
 
+Cumplimentaremos todos nuestros datos en la pantalla siguiente.  
 
+En la siguiente pantalla ponemos los datos bancarios  
+
+![](http://grabilla.com/05515-5c00eb92-46b5-459e-9771-258ed566c7b7.png)
 
 
