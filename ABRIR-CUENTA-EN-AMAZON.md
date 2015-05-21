@@ -28,4 +28,6 @@ Una vez verificada la identidad hemos de seleccionar un plan de soporte
 
 ![](http://grabilla.com/05515-7b447fc2-4008-4122-8402-554e1e08a223.png)
 
+Nos aparecerá esta pantalla de bienvenida, hemos de seleccionar  
 
+![](http://grabilla.com/05515-c2fd527d-d53e-4f99-a934-6f0d5204c791.png)
