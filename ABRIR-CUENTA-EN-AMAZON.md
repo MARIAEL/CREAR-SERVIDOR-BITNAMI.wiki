@@ -6,4 +6,10 @@ Lo primero que hay que hacer es registrarse (inscribirse)
 
 ![](http://grabilla.com/05515-85c0a1aa-8e63-48de-b476-401314586edc.png)
 
+Hacemos clic en **identificarse**  
+
+![](http://grabilla.com/05515-db384ccb-7c79-4644-b82b-d31251060e71.png)
+
+
+
 
