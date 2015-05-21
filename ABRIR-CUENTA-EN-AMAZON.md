@@ -16,4 +16,6 @@ En la siguiente pantalla ponemos los datos bancarios
 
 ![](http://grabilla.com/05515-5c00eb92-46b5-459e-9771-258ed566c7b7.png)
 
+En la pantalla siguiente pulsamos **LLAMAME AHORA**  
+
 
