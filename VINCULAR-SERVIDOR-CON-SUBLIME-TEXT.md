@@ -1,1 +1,1 @@
-[SFTP](https://github.com/MARIAEL/BOOTSTRAP-SUBLIME-TEXT-Instalar-SFTP/wiki/Instalar-SFTP-en-Sublime-text)HHH
+[SFTP](https://github.com/MARIAEL/BOOTSTRAP-SUBLIME-TEXT-Instalar-SFTP/wiki/Instalar-SFTP-en-Sublime-text)
